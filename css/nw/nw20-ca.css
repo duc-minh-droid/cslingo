@@ -1,0 +1,175 @@
+/* Lecture 20 (artificial life and cellular automata): lesson figures, demos and workshop styles (classes prefixed nw20-). */
+.nw20-svg {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 0 auto;
+}
+.nw20-t {
+  font-weight: 900;
+  font-size: 15px;
+  fill: var(--text);
+}
+.nw20-s {
+  font-weight: 700;
+  font-size: 12px;
+  fill: var(--text-dim);
+}
+.nw20-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+.nw20-k {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  margin-right: -6px;
+}
+.nw20-k.amber {
+  background: var(--amber);
+}
+.nw20-k.teal {
+  background: var(--teal);
+}
+.nw20-k.violet {
+  background: var(--violet);
+}
+.nw20-k.blue {
+  background: var(--blue);
+}
+.nw20-note {
+  min-height: 1.4em;
+  margin: 8px 0 0;
+  font-weight: 700;
+  font-size: 14px;
+}
+.nw20-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.nw20-stat {
+  flex: 1 1 110px;
+  background: var(--bg-2);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 6px 12px;
+}
+.nw20-stat small {
+  display: block;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-faint);
+}
+.nw20-stat b {
+  font-size: 18px;
+  font-weight: 900;
+}
+.nw20-stat.amber b {
+  color: var(--amber-ink);
+}
+.nw20-stat.teal b {
+  color: var(--teal-ink);
+}
+.nw20-stat.violet b {
+  color: var(--violet-ink);
+}
+.nw20-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.nw20-chip.ok {
+  opacity: 0.6;
+}
+.nw20-chip small {
+  font-weight: 700;
+}
+.nw20-k.faint {
+  background: var(--text-faint);
+}
+.nw20-k.rose {
+  background: var(--rose);
+}
+.nw20-stat.blue b {
+  color: var(--blue-ink);
+}
+.nw20-stat.rose b {
+  color: var(--rose-ink);
+}
+.nw20-svg.sq {
+  max-width: 320px;
+}
+.nw20-k.violet,
+.nw20-k.amber {
+  border: 0;
+}
+.nw20-rules {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+.nw20-rule {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel-2);
+  cursor: pointer;
+  font: inherit;
+}
+.nw20-rule:hover {
+  border-color: var(--violet);
+}
+.nw20-rule span {
+  display: flex;
+  gap: 2px;
+}
+.nw20-rule i {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.nw20-rule i.on {
+  background: var(--violet);
+}
+.nw20-pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+.nw20-pair figure {
+  margin: 0;
+  width: 170px;
+  text-align: center;
+}
+.nw20-pair figcaption {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+.nw20-k.line {
+  background: var(--line);
+  border: 1px solid var(--line-2);
+}

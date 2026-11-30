@@ -1,0 +1,318 @@
+{
+  "slug": "lecture-19",
+  "dir": "l19",
+  "title": "Self-organising maps",
+  "outline": "Lecture 19 video (Nature-Inspired Computation, ECM3412): Self-organising maps. 10 scenes, 115 s. Running example: Wren's paint shop, a 6 x 6 wall of hooks learning RGB paints. Sources js/content/nic/l19-01.js (PAINTS, winnerFig, wallDemo seed 3, unfoldDemo seeds 5 and 9), l19-02.js, l19-03.js. Demo numbers recomputed and asserted in videos/l19/common.js. COLOURS: green = winner (BMU), good map; orange = neighbours, bad start; blue = inputs and data; purple = map nodes and the net; red = knots, problems; grey = neutral.",
+  "titleCard": {
+    "kicker": "Nature-Inspired · Lecture 19",
+    "title": "Self-organising maps",
+    "sub": "A wall of hooks that learns to hang similar paints side by side",
+    "who": "sprout",
+    "dur": 4
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "file": "scene-01-title.js",
+      "kicker": "Nature-Inspired · Lecture 19",
+      "title": [
+        "Self-organising maps"
+      ],
+      "dur": 4,
+      "caps": [],
+      "spec": "Lecture 19 video: title card"
+    },
+    {
+      "n": 2,
+      "file": "scene-02-unlabelled.js",
+      "kicker": "LEARNING WITH NO ANSWER KEY",
+      "title": [
+        "Paint tins",
+        "with no names"
+      ],
+      "dur": 12,
+      "caps": [
+        [
+          0.4,
+          3,
+          "Wren's paint tins carry only three numbers: red, green, blue."
+        ],
+        [
+          3.2,
+          5.6,
+          "No names, no groups: nobody gives the answers."
+        ],
+        [
+          5.8,
+          8.2,
+          "Supervised learning has targets. Unsupervised has inputs only."
+        ],
+        [
+          8.4,
+          11.7,
+          "Wren's job is unsupervised: find the order in the data."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 02-unlabelled: Wren's tins carry only three numbers (red, green, blue). Four tins pop in a row (y 30..230) with their numbers; a red 'no names, no groups' tag; then two cards: Supervised (blue, inputs + targets) and Unsupervised (green, inputs only), the green one gets a 'Wren's job' tag. Story: 0.4 tins, 3.2 red tag, 5.8 cards, 8.4 Wren's job; hold to 12."
+    },
+    {
+      "n": 3,
+      "file": "scene-03-map.js",
+      "kicker": "SELF-ORGANISING MAPS",
+      "title": [
+        "Many numbers in,",
+        "a small map out"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "A self-organising map squashes many numbers onto a small grid."
+        ],
+        [
+          3.6,
+          6.6,
+          "Similar items land side by side: neighbours stay neighbours."
+        ],
+        [
+          6.8,
+          9.6,
+          "Two hundred countries, 39 numbers each, became one 2D map."
+        ],
+        [
+          9.8,
+          12.7,
+          "A rich-to-poor order appeared by itself, with clusters."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 03-map: what a SOM is for. Left: a box of scattered tins (coloured dots, 'many numbers each'); an arrow; right: the trained 6 x 6 wall (coop after 300 paints) where similar colours sit together. Then a country example card below: 200+ countries x 39 indicators -> a 2D map, rich to poor (an arrow tag), with clusters. Story: 0.4 scatter, 1.6 arrow, 2.0 wall; 3.6 'neighbours stay neighbours' tag; 6.8 country card; 9.8 rich -> poor tag."
+    },
+    {
+      "n": 4,
+      "file": "scene-04-wiring.js",
+      "kicker": "HOW A SOM IS WIRED",
+      "title": [
+        "One input per feature,",
+        "every hook connected"
+      ],
+      "dur": 12,
+      "caps": [
+        [
+          0.4,
+          3,
+          "One input node per feature: red, green and blue."
+        ],
+        [
+          3.2,
+          6,
+          "Every input connects to every map node by a weight."
+        ],
+        [
+          6.2,
+          9,
+          "So each hook carries three weights: its own colour."
+        ],
+        [
+          9.2,
+          11.7,
+          "No backpropagation here: just competition and co-operation."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 04-wiring: three blue input nodes (red, green, blue) on the left, a 3 x 3 map of hooks on the right; 27 weighted lines draw in, input by input. Then one hook (centre) is lifted out: its three weights 0.8 / 0.3 / 0.2 appear as chips and the hook fills with that colour. Last, a grey card: no backpropagation, competition + co-operation. Story: 0.4 inputs, 3.2 lines (3.2-5.6), 6.2 weights, 9.2 card."
+    },
+    {
+      "n": 5,
+      "file": "scene-05-winner.js",
+      "kicker": "COMPETITION",
+      "title": [
+        "Which hook",
+        "is closest?"
+      ],
+      "dur": 12,
+      "caps": [
+        [
+          0.4,
+          3,
+          "A deep red paint arrives. Every hook competes for it."
+        ],
+        [
+          3.2,
+          6.2,
+          "Each hook measures its Euclidean distance to the paint."
+        ],
+        [
+          6.4,
+          9,
+          "Hook A is closest: 0.15."
+        ],
+        [
+          9.2,
+          11.7,
+          "The winner is the best matching unit, the BMU."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 05-winner: a deep red paint (left) against four hooks A..D (L19.WIN). Grey lines draw to each hook, distance chips appear one by one (0.15, then the far ones), hook A turns green with a ring, then a green 'BMU' tag. Story: 0.4 paint + hooks, 3.2 lines and distances, 6.4 A wins, 9.2 BMU tag."
+    },
+    {
+      "n": 6,
+      "file": "scene-06-neighbours.js",
+      "kicker": "CO-OPERATION",
+      "title": [
+        "Pull the neighbours",
+        "along too"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.2,
+          "Wren's wall: 36 hooks, all a dull grey at first."
+        ],
+        [
+          3.4,
+          6.2,
+          "Cornflower wins a hook, and its neighbours move towards it too."
+        ],
+        [
+          6.4,
+          8.6,
+          "That is co-operation: neighbours learn similar colours."
+        ],
+        [
+          8.8,
+          12.7,
+          "Winner only? A few bright hooks, and no order at all."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 06-neighbours: the 6 x 6 wall (L19.WALL) starts grey (snapshot 0). The first paint (L19.WALL.first, Cornflower) appears on the right; its BMU rings green, its neighbours orange, and the colours blend from snapshot 0 to snapshot 1. At 8.8 the big wall fades and two small finished walls appear: 'neighbours move too' (coop 300) and 'winner only' (solo 300). Story: 0.4 grey wall, 3.4 Poppy + BMU + neighbours, 4.2-5.6 blend, 6.4 co-operation tag, 8.8 the comparison."
+    },
+    {
+      "n": 7,
+      "file": "scene-07-schedule.js",
+      "kicker": "THE LEARNING LOOP",
+      "title": [
+        "Big moves first,",
+        "small moves later"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.2,
+          "Repeat: pick a paint, find the winner, pull its neighbourhood."
+        ],
+        [
+          3.4,
+          6.4,
+          "Early on, big moves: a high learning rate, a wide neighbourhood."
+        ],
+        [
+          6.6,
+          9.6,
+          "Both shrink over time, so later paints only polish."
+        ],
+        [
+          9.8,
+          12.7,
+          "After 300 paints: smooth bands of colour."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 07-schedule: the wall trains from snapshot 0 to 25, 100 and 300 (blending between them) while two bars on the right shrink: learning rate (blue, 0.60 -> 0.05) and neighbourhood (orange, 3.5 -> 0.5); a 'paints hung' tile counts 0 -> 300. A recipe strip sits at the top right first. Story: 0.4 recipe (pick, winner, pull), 3.4 bars and training starts, training runs 3.6-9.6, 9.8 'smooth bands' tag."
+    },
+    {
+      "n": 8,
+      "file": "scene-08-unfold.js",
+      "kicker": "UNFOLDING AND KNOTS",
+      "title": [
+        "The map spreads",
+        "like a net"
+      ],
+      "dur": 14,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Now a 5 by 5 map learns points spread over a square."
+        ],
+        [
+          3.6,
+          7,
+          "It starts bunched up, then unfolds: 10, 20, 40, 80, 160 steps."
+        ],
+        [
+          7.2,
+          10.2,
+          "A twisted start with a fast-shrinking neighbourhood..."
+        ],
+        [
+          10.4,
+          13.7,
+          "...ties a knot that never comes undone."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 08-unfold: left, a 5 x 5 net (L19.NET.good) unfolds over the square through the snapshots 0, 10, 20, 40, 80, 160 (blended), with a step tile. Right, the bad start (L19.NET.bad): twisted at 0, still knotted at 160, a red 'knot: 6 folded squares' tag. Story: 0.4 good net bunched, 3.6-7.0 unfolds, 7.2 bad net twisted, 8.4-10.0 trains, 10.4 knot tag."
+    },
+    {
+      "n": 9,
+      "file": "scene-09-uses.js",
+      "kicker": "STARTS AND USES",
+      "title": [
+        "Start well,",
+        "then put it to work"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Better starts: data-range random, principal components, real samples, k-means."
+        ],
+        [
+          3.6,
+          6.6,
+          "SOMs help with visualisation, speech, diagnostics and data mining."
+        ],
+        [
+          6.8,
+          9.8,
+          "Five objectives can't be plotted, so a SOM clusters the solutions..."
+        ],
+        [
+          10,
+          12.7,
+          "...and each node is coloured by the objective it does best."
+        ]
+      ],
+      "spec": "Lecture 19 video, scene 09-uses: a 'better starts' card (four lines) on the left; four use tags on the right; then a many-objective strip: five objective chips (O1..O5, five tones) above a 5 x 5 map whose nodes take the tone of the objective their solutions do best (a fixed, illustrative pattern of clusters). Story: 0.4 better starts card, 3.6 use tags, 6.8 objectives + plain map, 10.0 the map colours in."
+    }
+  ],
+  "recap": {
+    "file": "scene-10-recap.js",
+    "dur": 9,
+    "rows": [
+      0.8,
+      1.9,
+      3
+    ],
+    "points": [
+      {
+        "head": "Nearest hook wins the paint",
+        "tone": "green",
+        "pictogram": "a paint and three hooks, the line to the nearest turns green"
+      },
+      {
+        "head": "Neighbours move too: a map forms",
+        "tone": "orange",
+        "pictogram": "seven hooks, the middle turns red, its neighbours blush"
+      },
+      {
+        "head": "Shrink slowly, or it knots",
+        "tone": "purple",
+        "pictogram": "a 5 by 5 net unfolds flat"
+      }
+    ],
+    "cta": "Next: Workshop 19.W",
+    "spec": "Lecture 19 · Self-organising maps, scene 10-recap: three rows, each a small animated pictogram and one bold line (bare scene). Story (local seconds): 0.1 title and Sprout, rows slide in at 0.8 / 1.9 / 3.0, each pictogram starts 0.4 s after its row, 4.2-4.8 the call to action 'Next: Workshop 19.W'. Every pictogram plays once and holds its finished frame; all are done by 6.5 s. Row 1 (green): a paint and three hooks; the line to the nearest hook turns green. Row 2 (orange): a row of seven grey hooks; the middle one turns red, then its neighbours blush towards it. Row 3 (purple): a 5 by 5 net unfolds from bunched to flat (L19.NET.good, 0 to 160 steps)."
+  }
+}

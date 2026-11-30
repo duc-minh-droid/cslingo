@@ -1,4 +1,4 @@
-/* Recap videos for Nature-Inspired lectures 1 to 8 and 11 to 18: one node after each lecture's boss quiz.
+/* Recap videos for Nature-Inspired lectures 1 to 8 and 11 to 20: one node after each lecture's boss quiz.
    Each is a one-step lesson that plays videos/out/lecture-N.mp4 (made from videos/lecture-N.html, see videos/README.md).
    A video is a bonus (m.video): it never counts towards finishing a lecture or a course, and watching it keeps the
    streak alive and pays the review amount (5 XP) without adding to lesson counts. */
@@ -230,10 +230,57 @@
         "Spiking heuristic units",
       ],
     },
+    {
+      n: 19,
+      blurb:
+        "Lecture 19 in pictures: unsupervised learning, the best matching unit, neighbours that move together and maps that unfold.",
+      chapters: [
+        "Paint tins with no names",
+        "Many numbers in, a small map out",
+        "How a SOM is wired",
+        "Which hook is closest?",
+        "Pull the neighbours along",
+        "Big moves first, small moves later",
+        "Unfolding and knots",
+        "Better starts and uses",
+      ],
+    },
+    {
+      n: 20,
+      blurb:
+        "Lecture 20 in pictures: cells and neighbours, parallel rules, Wolfram's 256 rules, the Game of Life and cave levels.",
+      chapters: [
+        "A toy universe that builds itself",
+        "Who counts as a neighbour?",
+        "Everybody moves at once",
+        "Eight patterns, 256 rules",
+        "The Game of Life",
+        "Local, parallel, the same everywhere",
+        "Carve a cave with one rule",
+      ],
+    },
   ];
 
   // videos that have the voice-over, with their length in whole minutes; the others are still the silent versions
-  const NARRATED = { 1: 4, 2: 4, 3: 4, 4: 4, 5: 3, 6: 3, 7: 4, 8: 4, 11: 4, 12: 4, 13: 4, 15: 4, 16: 5, 17: 4, 18: 5 };
+  const NARRATED = {
+    1: 4,
+    2: 4,
+    3: 4,
+    4: 4,
+    5: 3,
+    6: 3,
+    7: 4,
+    8: 4,
+    11: 4,
+    12: 4,
+    13: 4,
+    15: 4,
+    16: 5,
+    17: 4,
+    18: 5,
+    19: 4,
+    20: 4,
+  };
 
   VIDEOS.forEach(({ n, blurb, chapters }) => {
     const mins = NARRATED[n] || 2,

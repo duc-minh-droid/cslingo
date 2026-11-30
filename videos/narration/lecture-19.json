@@ -1,0 +1,211 @@
+{
+ "engine": "qwen",
+ "voices": {
+  "qwen": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "language": "English",
+   "ref": "videos/voice-ref/narrator.wav",
+   "ref_text": "On the battlefield, four players with monster-like strength appeared. Each of the players had already destroyed their colonies. These players were so equally strong, they created a four-way deadlock."
+  }
+ },
+ "pace": {
+  "pause": 0.5,
+  "lead": 0.5,
+  "tail": 0.8,
+  "speed": 1,
+  "warp": true,
+  "minStretch": 0.55
+ },
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "look": {
+  "bar": false
+ },
+ "scenes": [
+  {
+   "at": [
+    0.9
+   ],
+   "lines": [
+    "Lecture nineteen. Self-organising maps. How a grid of nodes learns to put similar things side by side, with no teacher at all."
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Wren runs a paint shop. Every tin arrives with just three numbers on the lid: how much red, green and blue.",
+     "Wren's paint tins carry only three numbers: red, green, blue."
+    ],
+    [
+     "There are no names and no groups. Nobody tells Wren which paints belong together.",
+     "No names, no groups: nobody gives the answers."
+    ],
+    [
+     "Supervised learning gets inputs and targets, like flashcards with answers on the back. Unsupervised learning gets inputs only.",
+     "Supervised learning has targets. Unsupervised has inputs only."
+    ],
+    [
+     "So Wren's job is unsupervised: find the order hiding in the data.",
+     "Wren's job is unsupervised: find the order in the data."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "A self-organising map takes items described by many numbers and squashes them onto a small grid.",
+     "A self-organising map squashes many numbers onto a small grid."
+    ],
+    [
+     "Similar items land on nearby nodes, so neighbours in the data stay neighbours on the map.",
+     "Similar items land side by side: neighbours stay neighbours."
+    ],
+    [
+     "In one study, more than two hundred countries, each described by thirty-nine quality of life indicators, became one flat map.",
+     "Two hundred countries, 39 numbers each, became one 2D map."
+    ],
+    [
+     "A rich to poor order appeared by itself, from left to right, with clusters of similar countries.",
+     "A rich-to-poor order appeared by itself, with clusters."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "The map has one input node per feature. For Wren, that is red, green and blue.",
+     "One input node per feature: red, green and blue."
+    ],
+    [
+     "Every input is connected to every node of the map by a weighted link.",
+     "Every input connects to every map node by a weight."
+    ],
+    [
+     "So each hook on the wall holds three weights, which you can read as its own colour.",
+     "So each hook carries three weights: its own colour."
+    ],
+    [
+     "There is no backpropagation here. The map learns by competition, then co-operation.",
+     "No backpropagation here: just competition and co-operation."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "A deep red paint arrives, and every hook competes for it.",
+     "A deep red paint arrives. Every hook competes for it."
+    ],
+    [
+     "Each hook measures its Euclidean distance to the paint: compare red with red, green with green, blue with blue.",
+     "Each hook measures its Euclidean distance to the paint."
+    ],
+    [
+     "Hook A is closest, at a distance of nought point one five. The others are far away.",
+     "Hook A is closest: 0.15."
+    ],
+    [
+     "The winner is called the best matching unit, or B M U.",
+     "The winner is the best matching unit, the BMU."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Here is Wren's wall: thirty-six hooks, all a dull grey to begin with.",
+     "Wren's wall: 36 hooks, all a dull grey at first."
+    ],
+    [
+     "A cornflower blue paint wins one hook, and the hooks around it move towards blue as well.",
+     "Cornflower wins a hook, and its neighbours move towards it too."
+    ],
+    [
+     "That is co-operation. Because neighbours move together, neighbouring hooks end up with similar colours.",
+     "That is co-operation: neighbours learn similar colours."
+    ],
+    [
+     "Let only the winner move, and you get a few bright hooks in a sea of grey, with no order at all.",
+     "Winner only? A few bright hooks, and no order at all."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Training repeats one loop: pick a random paint, find the winner, and pull its neighbourhood towards the paint.",
+     "Repeat: pick a paint, find the winner, pull its neighbourhood."
+    ],
+    [
+     "Early on the moves are big: a high learning rate and a wide neighbourhood.",
+     "Early on, big moves: a high learning rate, a wide neighbourhood."
+    ],
+    [
+     "Both shrink over time, so later paints only polish a hook or two.",
+     "Both shrink over time, so later paints only polish."
+    ],
+    [
+     "After three hundred paints, smooth bands of colour run right across the wall.",
+     "After 300 paints: smooth bands of colour."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Now watch a five by five map learn points spread evenly over a square.",
+     "Now a 5 by 5 map learns points spread over a square."
+    ],
+    [
+     "It starts bunched in the middle, then unfolds like a net: ten, twenty, forty, eighty, then a hundred and sixty steps.",
+     "It starts bunched up, then unfolds: 10, 20, 40, 80, 160 steps."
+    ],
+    [
+     "Start it twisted instead, and let the neighbourhood shrink too fast.",
+     "A twisted start with a fast-shrinking neighbourhood..."
+    ],
+    [
+     "The twist turns into a knot that never comes undone.",
+     "...ties a knot that never comes undone."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Better starts help: random weights within the range of the data, principal components, real samples, or k-means.",
+     "Better starts: data-range random, principal components, real samples, k-means."
+    ],
+    [
+     "Self-organising maps are used for visualisation, speech analysis, diagnostics and data mining.",
+     "SOMs help with visualisation, speech, diagnostics and data mining."
+    ],
+    [
+     "One use goes back to multi-objective search. Five objectives cannot be plotted, so a map clusters the solutions.",
+     "Five objectives can't be plotted, so a SOM clusters the solutions..."
+    ],
+    [
+     "Then each node is coloured by the objective that its solutions do best.",
+     "...and each node is coloured by the objective it does best."
+    ]
+   ]
+  },
+  {
+   "at": [
+    0.9,
+    2.0,
+    3.1
+   ],
+   "lines": [
+    "The nearest hook wins each new input.",
+    "Its neighbours move too, and that is what builds the map.",
+    "Shrink the learning rate and the neighbourhood slowly, or the map ties itself in a knot."
+   ]
+  }
+ ]
+}

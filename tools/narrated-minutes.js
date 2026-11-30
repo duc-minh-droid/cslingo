@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { root } from "./video-lib.js";
 
 const COURSES = [
-  ["lecture", "nic", 18],
+  ["lecture", "nic", 20],
   ["ds", "ds", 16],
   ["algo", "algo", 10],
 ];

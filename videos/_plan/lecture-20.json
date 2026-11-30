@@ -1,0 +1,285 @@
+{
+  "slug": "lecture-20",
+  "dir": "l20",
+  "title": "Artificial life and cellular automata",
+  "outline": "Lecture 20 video (Nature-Inspired Computation, ECM3412): Artificial life and cellular automata. 9 scenes, 107 s. Running example: Juniper's game Moss Caves. Sources js/content/nic/l20-01.js (ecaNext, lifeNext, caveNext, glider and blinker presets, cave seed 4 at 45% rock), l20-02.js, l20-03.js. Asserted in videos/l20/common.js. COLOURS: purple = on cells; green = the cell looked at, good outcomes; blue = neighbours; orange = rock, attention; red = fire, problems; grey = off.",
+  "titleCard": {
+    "kicker": "Nature-Inspired · Lecture 20",
+    "title": "Artificial life and cellular automata",
+    "sub": "Simple local rules, applied everywhere at once, grow whole worlds",
+    "who": "sprout",
+    "dur": 4
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "file": "scene-01-title.js",
+      "kicker": "Nature-Inspired · Lecture 20",
+      "title": [
+        "Artificial life and cellular automata"
+      ],
+      "dur": 4,
+      "caps": [],
+      "spec": "Lecture 20 video: title card"
+    },
+    {
+      "n": 2,
+      "file": "scene-02-universe.js",
+      "kicker": "A WORLD MADE OF SQUARES",
+      "title": [
+        "A toy universe",
+        "that builds itself"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.2,
+          "Juniper wants a game world that builds itself: Moss Caves."
+        ],
+        [
+          3.4,
+          6.2,
+          "In the late 1940s, Ulam and von Neumann imagined a toy universe of cells."
+        ],
+        [
+          6.4,
+          9.2,
+          "Each cell follows simple local rules..."
+        ],
+        [
+          9.4,
+          12.7,
+          "...and complex global patterns emerge."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 02-universe: Juniper's game 'Moss Caves' tag; a grey card 'late 1940s: Stan Ulam and John von Neumann'; then on the right a rule 90 automaton (L20.ECA[90]) draws row by row: blue 'local rules' tag, then a green 'global pattern' tag, and three field tags (chemistry, physics, biology). Story: 0.4 Moss Caves, 3.4 the 1940s card, 6.4 rows build to 9.2, 9.4 global pattern, 10.4 fields."
+    },
+    {
+      "n": 3,
+      "file": "scene-03-neighbours.js",
+      "kicker": "CELLS AND NEIGHBOURS",
+      "title": [
+        "Who counts",
+        "as a neighbour?"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.2,
+          "A cellular automaton is a grid of cells."
+        ],
+        [
+          3.4,
+          6.2,
+          "Each cell has a few states, usually two: active or inactive."
+        ],
+        [
+          6.4,
+          9.4,
+          "von Neumann neighbourhood: four cells. Moore: all eight."
+        ],
+        [
+          9.6,
+          12.7,
+          "Lines, grids or cubes, and often the edges wrap around."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 03-neighbours: the 5 x 5 automaton (L20.FIVE) with 'active' / 'inactive' tags; then two small neighbourhood grids: von Neumann (4 blue cells around a green centre) and Moore (8 blue cells); last, a 'wraps around' tag with an SVG arc from the right edge back to the left edge. Story: 0.4 grid, 3.4 state tags, 6.4 the two neighbourhoods, 9.6 wrap, 10.8 dimensions."
+    },
+    {
+      "n": 4,
+      "file": "scene-04-parallel.js",
+      "kicker": "RULES AND TICKS",
+      "title": [
+        "Everybody moves",
+        "at once"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.2,
+          "Time moves in ticks. Each tick, the rules update every cell."
+        ],
+        [
+          3.4,
+          6.2,
+          "A cell's next state depends on itself and its neighbours."
+        ],
+        [
+          6.4,
+          9.2,
+          "All cells change at once, from the same old configuration."
+        ],
+        [
+          9.4,
+          12.7,
+          "Each tick's grid is one system configuration."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 04-parallel: a one-line automaton (rows 3 and 4 of L20.ECA[90], cells 8..22 as 15 cells). Top row 'tick t'; a green ring marks one cell and blue rings its two neighbours, three arrows point to the cell below, which fills in; then ALL cells of the next row 'tick t + 1' appear at once; a 'system configuration' tag. Story: 0.4 top row, 3.4 one cell + neighbours, 6.4 the whole next row at once, 9.4 configuration tag."
+    },
+    {
+      "n": 5,
+      "file": "scene-05-elementary.js",
+      "kicker": "WOLFRAM'S ELEMENTARY CA",
+      "title": [
+        "Eight patterns,",
+        "256 rules"
+      ],
+      "dur": 14,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Wolfram's elementary CA: one row, two states, nearest neighbours."
+        ],
+        [
+          3.6,
+          6.6,
+          "Three cells make 8 patterns; each pattern says on or off next."
+        ],
+        [
+          6.8,
+          10.2,
+          "Rule 90, row after row, draws triangles inside triangles."
+        ],
+        [
+          10.4,
+          13.7,
+          "Eight on-or-off choices: 256 rules in all."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 05-elementary: Wolfram's elementary CA. Eight pattern cards (three cells over one output cell, rule 90: outputs 0 1 0 1 1 0 1 0 for patterns 111 .. 000) pop in on the left top; then a 31 x 16 grid draws rule 90 (L20.ECA[90]) row by row; then a big '256 rules' tile. Story: 0.4 'one row, two states' tags, 3.6 the eight patterns, 6.8-10.2 rows, 10.4 the 256 tile."
+    },
+    {
+      "n": 6,
+      "file": "scene-06-life.js",
+      "kicker": "THE GAME OF LIFE",
+      "title": [
+        "Two rules,",
+        "endless surprises"
+      ],
+      "dur": 14,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Conway's Game of Life uses just two rules."
+        ],
+        [
+          3.6,
+          6.6,
+          "Off with exactly 3 on neighbours: on. On with 2 or 3: stays on."
+        ],
+        [
+          6.8,
+          10.2,
+          "A glider rebuilds itself every 4 generations, one square along."
+        ],
+        [
+          10.4,
+          13.7,
+          "Nobody wrote walk into the rules: it emerges."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 06-life: Conway's Game of Life. Two rule cards (blue 'off cell: exactly 3 on neighbours, turns on', purple 'on cell: 2 or 3 on neighbours, stays on'), then a 14 x 12 torus (L20.GLIDER) stepping one generation every 0.4 s from 6.8 to 10.0 (generations 0..8), with a generation tile; 'emerges' tag at 10.4. Story: 0.4 title tag, 3.6 the two rule cards, 6.8 the glider walks, 10.4 emergent tag."
+    },
+    {
+      "n": 7,
+      "file": "scene-07-classes.js",
+      "kicker": "WHAT EVERY CA SHARES",
+      "title": [
+        "Local, parallel,",
+        "the same everywhere"
+      ],
+      "dur": 13,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Every CA is local, parallel and the same everywhere."
+        ],
+        [
+          3.6,
+          6.6,
+          "But you can't predict what a CA will do just from its rules."
+        ],
+        [
+          6.8,
+          10,
+          "Wolfram's classes: it settles flat, or into simple repeating shapes..."
+        ],
+        [
+          10.2,
+          12.7,
+          "...or chaos, or complex structures that last."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 07-classes: three property chips (localism, parallelism, homogeneity), a red 'can't predict it from the rules' tag, then Wolfram's four classes as four small pictures: class 1 rule 0 (all off), class 2 a blinker (L20.BLINK, flipping), class 3 rule 30, class 4 rule 110 (from L20.ECA, 31 x 16 at 8 px). Story: 0.4 properties, 3.6 can't predict, 6.8 classes 1 and 2, 10.2 classes 3 and 4."
+    },
+    {
+      "n": 8,
+      "file": "scene-08-caves.js",
+      "kicker": "CA IN THE WILD",
+      "title": [
+        "Carve a cave",
+        "with one rule"
+      ],
+      "dur": 14,
+      "caps": [
+        [
+          0.4,
+          3.4,
+          "Juniper's caves start as random rock."
+        ],
+        [
+          3.6,
+          7,
+          "The rule: rock if T is at least 5 in the 3 by 3 block, otherwise floor."
+        ],
+        [
+          7.2,
+          10.2,
+          "A few passes, and specks vanish while caves open up."
+        ],
+        [
+          10.4,
+          13.7,
+          "The same idea models forest fires and epidemics like Covid-19."
+        ]
+      ],
+      "spec": "Lecture 20 video, scene 08-caves: the cave map (L20.CAVE, 30 x 18 at 22 px) starts as random rock (orange, 45%); the rule card 'rock if T is at least 5 / T: rock in the 3 by 3 block / otherwise floor'; four passes at 7.4, 8.1, 8.8, 9.5 with a pass tile; then two tags: forest fires (red) and epidemics (blue). Story: 0.4 noise, 3.6 rule card, 7.2-10.2 passes, 10.4 the other uses."
+    }
+  ],
+  "recap": {
+    "file": "scene-09-recap.js",
+    "dur": 9,
+    "rows": [
+      0.8,
+      1.9,
+      3
+    ],
+    "points": [
+      {
+        "head": "Simple rules, every cell at once",
+        "tone": "blue",
+        "pictogram": "a row of cells, the next row appears all at once"
+      },
+      {
+        "head": "Two Life rules make gliders",
+        "tone": "purple",
+        "pictogram": "a glider steps four generations"
+      },
+      {
+        "head": "One local rule carves caves",
+        "tone": "orange",
+        "pictogram": "cave noise smooths into caves"
+      }
+    ],
+    "cta": "Next: Workshop 20.W",
+    "spec": "Lecture 20 · Artificial life and cellular automata, scene 09-recap: three rows, each a small animated pictogram and one bold line (bare scene). Story (local seconds): 0.1 title and Sprout, rows slide in at 0.8 / 1.9 / 3.0, each pictogram starts 0.4 s after its row, 4.2-4.8 the call to action 'Next: Workshop 20.W'. Every pictogram plays once and holds its finished frame; all are done by 6.5 s. Row 1 (blue): a row of seven cells; all of them switch together (parallel update). Row 2 (purple): a glider steps through four generations on a small grid. Row 3 (orange): the cave map smooths from noise to caves (L20.CAVE 0 to 4)."
+  }
+}
