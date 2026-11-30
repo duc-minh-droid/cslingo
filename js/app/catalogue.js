@@ -30,6 +30,8 @@
         16: "Lecture 16 — Neural networks",
         17: "Lecture 17 — Spiking neural networks",
         18: "Lecture 18 — Neuromorphic computing",
+        19: "Lecture 19 — Self-organising maps",
+        20: "Lecture 20 — Artificial life and cellular automata",
       },
     },
     ds: {

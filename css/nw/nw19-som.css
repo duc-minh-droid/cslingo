@@ -1,0 +1,114 @@
+/* Lecture 19 (self-organising maps): lesson figures, demos and workshop styles (classes prefixed nw19-). */
+.nw19-svg {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 0 auto;
+}
+.nw19-t {
+  font-weight: 900;
+  font-size: 15px;
+  fill: var(--text);
+}
+.nw19-s {
+  font-weight: 700;
+  font-size: 12px;
+  fill: var(--text-dim);
+}
+.nw19-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+.nw19-k {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  margin-right: -6px;
+}
+.nw19-k.amber {
+  background: var(--amber);
+}
+.nw19-k.teal {
+  background: var(--teal);
+}
+.nw19-k.violet {
+  background: var(--violet);
+}
+.nw19-k.blue {
+  background: var(--blue);
+}
+.nw19-note {
+  min-height: 1.4em;
+  margin: 8px 0 0;
+  font-weight: 700;
+  font-size: 14px;
+}
+.nw19-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.nw19-stat {
+  flex: 1 1 110px;
+  background: var(--bg-2);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 6px 12px;
+}
+.nw19-stat small {
+  display: block;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-faint);
+}
+.nw19-stat b {
+  font-size: 18px;
+  font-weight: 900;
+}
+.nw19-stat.amber b {
+  color: var(--amber-ink);
+}
+.nw19-stat.teal b {
+  color: var(--teal-ink);
+}
+.nw19-stat.violet b {
+  color: var(--violet-ink);
+}
+.nw19-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.nw19-chip.ok {
+  opacity: 0.6;
+}
+.nw19-chip small {
+  font-weight: 700;
+}
+.nw19-k.faint {
+  background: var(--text-faint);
+}
+.nw19-k.rose {
+  background: var(--rose);
+}
+.nw19-stat.blue b {
+  color: var(--blue-ink);
+}
+.nw19-stat.rose b {
+  color: var(--rose-ink);
+}
+.nw19-svg.sq {
+  max-width: 320px;
+}

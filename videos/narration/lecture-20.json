@@ -1,0 +1,191 @@
+{
+ "engine": "qwen",
+ "voices": {
+  "qwen": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "language": "English",
+   "ref": "videos/voice-ref/narrator.wav",
+   "ref_text": "On the battlefield, four players with monster-like strength appeared. Each of the players had already destroyed their colonies. These players were so equally strong, they created a four-way deadlock."
+  }
+ },
+ "pace": {
+  "pause": 0.5,
+  "lead": 0.5,
+  "tail": 0.8,
+  "speed": 1,
+  "warp": true,
+  "minStretch": 0.55
+ },
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "look": {
+  "bar": false
+ },
+ "scenes": [
+  {
+   "at": [
+    0.9
+   ],
+   "lines": [
+    "Lecture twenty. Artificial life and cellular automata. How simple local rules, applied everywhere at once, grow whole worlds."
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Juniper is making a little game called Moss Caves, and wants the world to build itself.",
+     "Juniper wants a game world that builds itself: Moss Caves."
+    ],
+    [
+     "In the late nineteen forties, Stan Ulam and John von Neumann imagined a toy universe made of cells, with the same rules acting everywhere.",
+     "In the late 1940s, Ulam and von Neumann imagined a toy universe of cells."
+    ],
+    [
+     "Each cell follows a few simple rules, looking only at the cells next to it.",
+     "Each cell follows simple local rules..."
+    ],
+    [
+     "Yet complex global patterns emerge. That idea has been used in chemistry, physics and biology.",
+     "...and complex global patterns emerge."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "A cellular automaton is a grid of cells.",
+     "A cellular automaton is a grid of cells."
+    ],
+    [
+     "Each cell is in one of a few states, usually just two: active or inactive.",
+     "Each cell has a few states, usually two: active or inactive."
+    ],
+    [
+     "Its neighbourhood decides who it listens to. The von Neumann neighbourhood is four cells; the Moore neighbourhood is all eight around it.",
+     "von Neumann neighbourhood: four cells. Moore: all eight."
+    ],
+    [
+     "Grids can be lines, sheets or cubes, and often the edges wrap around to the other side.",
+     "Lines, grids or cubes, and often the edges wrap around."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Time moves in ticks, and at each tick the rules update every cell.",
+     "Time moves in ticks. Each tick, the rules update every cell."
+    ],
+    [
+     "A cell's next state depends on its own state and its neighbours' states.",
+     "A cell's next state depends on itself and its neighbours."
+    ],
+    [
+     "All the cells change together, each one reading the same old configuration.",
+     "All cells change at once, from the same old configuration."
+    ],
+    [
+     "So each tick, the whole grid is one system configuration.",
+     "Each tick's grid is one system configuration."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Stephen Wolfram studied the simplest family: one row of cells, two states, and nearest neighbours only.",
+     "Wolfram's elementary CA: one row, two states, nearest neighbours."
+    ],
+    [
+     "Three cells make eight possible patterns, and the rule says for each one whether the middle cell is on or off next.",
+     "Three cells make 8 patterns; each pattern says on or off next."
+    ],
+    [
+     "Rule ninety, drawn row after row, makes triangles inside triangles.",
+     "Rule 90, row after row, draws triangles inside triangles."
+    ],
+    [
+     "Eight on or off choices give two hundred and fifty-six rules in all.",
+     "Eight on-or-off choices: 256 rules in all."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Conway's Game of Life needs only two rules.",
+     "Conway's Game of Life uses just two rules."
+    ],
+    [
+     "An off cell with exactly three on neighbours turns on. An on cell with two or three on neighbours stays on. Everything else is off.",
+     "Off with exactly 3 on neighbours: on. On with 2 or 3: stays on."
+    ],
+    [
+     "A glider rebuilds itself every four generations, one square further along.",
+     "A glider rebuilds itself every 4 generations, one square along."
+    ],
+    [
+     "Nobody wrote walking into the rules. It simply emerges.",
+     "Nobody wrote walk into the rules: it emerges."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Every cellular automaton is local, parallel and homogeneous: the same rules everywhere.",
+     "Every CA is local, parallel and the same everywhere."
+    ],
+    [
+     "But you cannot predict what one will do just by reading its rules.",
+     "But you can't predict what a CA will do just from its rules."
+    ],
+    [
+     "So Wolfram sorted them by what they do. Some settle into one flat state, some into simple shapes that repeat.",
+     "Wolfram's classes: it settles flat, or into simple repeating shapes..."
+    ],
+    [
+     "Others turn chaotic, and some grow complex structures that last a long time.",
+     "...or chaos, or complex structures that last."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Juniper's caves start as random rock.",
+     "Juniper's caves start as random rock."
+    ],
+    [
+     "The rule is: a cell becomes rock if at least five of the nine cells in its three by three block are rock, otherwise floor.",
+     "The rule: rock if T is at least 5 in the 3 by 3 block, otherwise floor."
+    ],
+    [
+     "After a few passes, the specks vanish and caves open up.",
+     "A few passes, and specks vanish while caves open up."
+    ],
+    [
+     "The same idea models forest fires and epidemics such as Covid nineteen.",
+     "The same idea models forest fires and epidemics like Covid-19."
+    ]
+   ]
+  },
+  {
+   "at": [
+    0.9,
+    2.0,
+    3.1
+   ],
+   "lines": [
+    "Simple local rules update every cell at once.",
+    "Two rules in the Game of Life are enough to make gliders.",
+    "And one local rule can carve a whole cave level."
+   ]
+  }
+ ]
+}

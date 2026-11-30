@@ -19,6 +19,8 @@ Animated explainers (square 1080 x 1080, on-screen captions; the narrated ones a
 | Lecture 16: Neural networks | `lecture-16.html` | 5:03 | `out/lecture-16.mp4` |
 | Lecture 17: Spiking neural networks | `lecture-17.html` | 4:16 | `out/lecture-17.mp4` |
 | Lecture 18: Neuromorphic computing | `lecture-18.html` | 4:39 | `out/lecture-18.mp4` |
+| Lecture 19: Self-organising maps | `lecture-19.html` | 4:05 | `out/lecture-19.mp4` |
+| Lecture 20: Artificial life and cellular automata | `lecture-20.html` | 3:31 | `out/lecture-20.mp4` |
 
 - **Preview:** `python serve.py 8651`, then open `http://localhost:8651/videos/lecture-5.html` (space plays and pauses, ← → jump 1 s, `[` `]` jump scenes, the slider scrubs).
 - **Look at a frame:** `node tools/video-still.js lecture-5 s3@4.5,s5@8 /tmp/stills` (scene number `@` seconds into it, or absolute seconds; `info` lists the scenes).

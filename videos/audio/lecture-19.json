@@ -1,0 +1,671 @@
+{
+ "engine": "qwen",
+ "fake": false,
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "scenes": [
+  {
+   "dur": 10.96,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     10.96,
+     4
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     9.31,
+     "Lecture nineteen. Self-organising maps. How a grid of nodes learns to put similar things side by side, with no teacher at all."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/ba87ac954d998f4e.wav",
+     "at": 0.5,
+     "len": 8.56
+    }
+   ]
+  },
+  {
+   "dur": 30,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     8.12,
+     3.2
+    ],
+    [
+     14.14,
+     5.8
+    ],
+    [
+     22.88,
+     8.4
+    ],
+    [
+     30,
+     12
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.87,
+     "Wren's paint tins carry only three numbers: red, green, blue."
+    ],
+    [
+     8.12,
+     13.89,
+     "No names, no groups: nobody gives the answers."
+    ],
+    [
+     14.14,
+     22.63,
+     "Supervised learning has targets. Unsupervised has inputs only."
+    ],
+    [
+     22.88,
+     28.17,
+     "Wren's job is unsupervised: find the order in the data."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/0a167e769c9b8262.wav",
+     "at": 0.5,
+     "len": 7.12
+    },
+    {
+     "file": "videos/audio/clips/36fcf5dda96b6084.wav",
+     "at": 8.12,
+     "len": 5.52
+    },
+    {
+     "file": "videos/audio/clips/a77df2875dc033e6.wav",
+     "at": 14.14,
+     "len": 8.24
+    },
+    {
+     "file": "videos/audio/clips/b38d3bb4b0d59603.wav",
+     "at": 22.88,
+     "len": 5.04
+    }
+   ]
+  },
+  {
+   "dur": 30.116,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.72,
+     3.6
+    ],
+    [
+     13.98,
+     6.8
+    ],
+    [
+     22.48,
+     9.8
+    ],
+    [
+     30.116,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.47,
+     "A self-organising map squashes many numbers onto a small grid."
+    ],
+    [
+     7.72,
+     13.73,
+     "Similar items land side by side: neighbours stay neighbours."
+    ],
+    [
+     13.98,
+     22.23,
+     "Two hundred countries, 39 numbers each, became one 2D map."
+    ],
+    [
+     22.48,
+     28.81,
+     "A rich-to-poor order appeared by itself, with clusters."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/ef57816cc2e5cf79.wav",
+     "at": 0.5,
+     "len": 6.72
+    },
+    {
+     "file": "videos/audio/clips/778ef6f3bef0826f.wav",
+     "at": 7.72,
+     "len": 5.76
+    },
+    {
+     "file": "videos/audio/clips/b3263a55bd9135f6.wav",
+     "at": 13.98,
+     "len": 8
+    },
+    {
+     "file": "videos/audio/clips/03debf8212eb6911.wav",
+     "at": 22.48,
+     "len": 6.08
+    }
+   ]
+  },
+  {
+   "dur": 25.101,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.4,
+     3.2
+    ],
+    [
+     12.06,
+     6.2
+    ],
+    [
+     17.52,
+     9.2
+    ],
+    [
+     25.101,
+     12
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.15,
+     "One input node per feature: red, green and blue."
+    ],
+    [
+     7.4,
+     11.81,
+     "Every input connects to every map node by a weight."
+    ],
+    [
+     12.06,
+     17.27,
+     "So each hook carries three weights: its own colour."
+    ],
+    [
+     17.52,
+     24.01,
+     "No backpropagation here: just competition and co-operation."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/d68030247807728d.wav",
+     "at": 0.5,
+     "len": 6.4
+    },
+    {
+     "file": "videos/audio/clips/9e6841931af9e532.wav",
+     "at": 7.4,
+     "len": 4.16
+    },
+    {
+     "file": "videos/audio/clips/60177b3e162b03ea.wav",
+     "at": 12.06,
+     "len": 4.96
+    },
+    {
+     "file": "videos/audio/clips/ff1219576dfa4c78.wav",
+     "at": 17.52,
+     "len": 6.24
+    }
+   ]
+  },
+  {
+   "dur": 26.448,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     5.16,
+     3.2
+    ],
+    [
+     13.42,
+     6.4
+    ],
+    [
+     20.16,
+     9.2
+    ],
+    [
+     26.448,
+     12
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     4.91,
+     "A deep red paint arrives. Every hook competes for it."
+    ],
+    [
+     5.16,
+     13.17,
+     "Each hook measures its Euclidean distance to the paint."
+    ],
+    [
+     13.42,
+     19.91,
+     "Hook A is closest: 0.15."
+    ],
+    [
+     20.16,
+     24.65,
+     "The winner is the best matching unit, the BMU."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/66034f332a50fe4b.wav",
+     "at": 0.5,
+     "len": 4.16
+    },
+    {
+     "file": "videos/audio/clips/e840306cd247395d.wav",
+     "at": 5.16,
+     "len": 7.76
+    },
+    {
+     "file": "videos/audio/clips/b1237a45931ea8a3.wav",
+     "at": 13.42,
+     "len": 6.24
+    },
+    {
+     "file": "videos/audio/clips/486e0fc136448cb6.wav",
+     "at": 20.16,
+     "len": 4.24
+    }
+   ]
+  },
+  {
+   "dur": 28.328,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.28,
+     3.4
+    ],
+    [
+     12.78,
+     6.4
+    ],
+    [
+     20.16,
+     8.8
+    ],
+    [
+     28.328,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.03,
+     "Wren's wall: 36 hooks, all a dull grey at first."
+    ],
+    [
+     6.28,
+     12.53,
+     "Cornflower wins a hook, and its neighbours move towards it too."
+    ],
+    [
+     12.78,
+     19.91,
+     "That is co-operation: neighbours learn similar colours."
+    ],
+    [
+     20.16,
+     26.57,
+     "Winner only? A few bright hooks, and no order at all."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/ce45d2260120fba4.wav",
+     "at": 0.5,
+     "len": 5.28
+    },
+    {
+     "file": "videos/audio/clips/f39739a46186a8c0.wav",
+     "at": 6.28,
+     "len": 6
+    },
+    {
+     "file": "videos/audio/clips/bdffbd0a5e740398.wav",
+     "at": 12.78,
+     "len": 6.88
+    },
+    {
+     "file": "videos/audio/clips/5d8700cb944d6beb.wav",
+     "at": 20.16,
+     "len": 6.16
+    }
+   ]
+  },
+  {
+   "dur": 25.008,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.96,
+     3.4
+    ],
+    [
+     13.42,
+     6.6
+    ],
+    [
+     18.72,
+     9.8
+    ],
+    [
+     25.008,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.71,
+     "Repeat: pick a paint, find the winner, pull its neighbourhood."
+    ],
+    [
+     7.96,
+     13.17,
+     "Early on, big moves: a high learning rate, a wide neighbourhood."
+    ],
+    [
+     13.42,
+     18.47,
+     "Both shrink over time, so later paints only polish."
+    ],
+    [
+     18.72,
+     23.61,
+     "After 300 paints: smooth bands of colour."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/3cf73c5ae37358c1.wav",
+     "at": 0.5,
+     "len": 6.96
+    },
+    {
+     "file": "videos/audio/clips/2b849fa3a3df8d1e.wav",
+     "at": 7.96,
+     "len": 4.96
+    },
+    {
+     "file": "videos/audio/clips/5987350855f20fcb.wav",
+     "at": 13.42,
+     "len": 4.8
+    },
+    {
+     "file": "videos/audio/clips/7dd01ef5911b59e9.wav",
+     "at": 18.72,
+     "len": 4.64
+    }
+   ]
+  },
+  {
+   "dur": 23.452,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.04,
+     3.6
+    ],
+    [
+     14.54,
+     7.2
+    ],
+    [
+     19.28,
+     10.4
+    ],
+    [
+     23.452,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     5.79,
+     "Now a 5 by 5 map learns points spread over a square."
+    ],
+    [
+     6.04,
+     14.29,
+     "It starts bunched up, then unfolds: 10, 20, 40, 80, 160 steps."
+    ],
+    [
+     14.54,
+     19.03,
+     "A twisted start with a fast-shrinking neighbourhood..."
+    ],
+    [
+     19.28,
+     22.89,
+     "...ties a knot that never comes undone."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/75841f06002614db.wav",
+     "at": 0.5,
+     "len": 5.04
+    },
+    {
+     "file": "videos/audio/clips/b9fcbe4a37864dc7.wav",
+     "at": 6.04,
+     "len": 8
+    },
+    {
+     "file": "videos/audio/clips/c0f39357c0303a7f.wav",
+     "at": 14.54,
+     "len": 4.24
+    },
+    {
+     "file": "videos/audio/clips/bfdeb6e41ec0d70f.wav",
+     "at": 19.28,
+     "len": 3.36
+    }
+   ]
+  },
+  {
+   "dur": 30.093,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     8.52,
+     3.6
+    ],
+    [
+     15.82,
+     6.8
+    ],
+    [
+     24.08,
+     10
+    ],
+    [
+     30.093,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     8.27,
+     "Better starts: data-range random, principal components, real samples, k-means."
+    ],
+    [
+     8.52,
+     15.57,
+     "SOMs help with visualisation, speech, diagnostics and data mining."
+    ],
+    [
+     15.82,
+     23.83,
+     "Five objectives can't be plotted, so a SOM clusters the solutions..."
+    ],
+    [
+     24.08,
+     29.21,
+     "...and each node is coloured by the objective it does best."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/af62f41c5cfa6468.wav",
+     "at": 0.5,
+     "len": 7.52
+    },
+    {
+     "file": "videos/audio/clips/29dcbefe9eef9968.wav",
+     "at": 8.52,
+     "len": 6.8
+    },
+    {
+     "file": "videos/audio/clips/2f8408381b01829c.wav",
+     "at": 15.82,
+     "len": 7.76
+    },
+    {
+     "file": "videos/audio/clips/3cbc541cd86d07e9.wav",
+     "at": 24.08,
+     "len": 4.88
+    }
+   ]
+  },
+  {
+   "dur": 15.209,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     3.64,
+     2
+    ],
+    [
+     7.74,
+     3.1
+    ],
+    [
+     15.209,
+     9
+    ]
+   ],
+   "caps": [],
+   "clips": [
+    {
+     "file": "videos/audio/clips/2910c098bcce74c2.wav",
+     "at": 0.5,
+     "len": 2.64
+    },
+    {
+     "file": "videos/audio/clips/b95f72d3218f71b8.wav",
+     "at": 3.64,
+     "len": 3.6
+    },
+    {
+     "file": "videos/audio/clips/6d726343e21acce7.wav",
+     "at": 7.74,
+     "len": 5.36
+    }
+   ]
+  }
+ ]
+}

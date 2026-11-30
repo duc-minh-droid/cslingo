@@ -55,6 +55,8 @@
     "css/nw/nw16-neural.css",
     "css/nw/nw17-spiking.css",
     "css/nw/nw18-neuromorphic.css",
+    "css/nw/nw19-som.css",
+    "css/nw/nw20-ca.css",
     ...CODELAB,
   ];
   const GROUPS = {
@@ -150,6 +152,16 @@
       "js/content/nic/l18-03.js",
       "js/content/nic/l18-workshop.js",
       "js/content/nic/boss-nic-18.js",
+      "js/content/nic/l19-01.js",
+      "js/content/nic/l19-02.js",
+      "js/content/nic/l19-03.js",
+      "js/content/nic/l19-workshop.js",
+      "js/content/nic/boss-nic-19.js",
+      "js/content/nic/l20-01.js",
+      "js/content/nic/l20-02.js",
+      "js/content/nic/l20-03.js",
+      "js/content/nic/l20-workshop.js",
+      "js/content/nic/boss-nic-20.js",
       "js/content/nic/videos.js",
     ],
     ds: [

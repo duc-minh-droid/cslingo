@@ -1,0 +1,598 @@
+{
+ "engine": "qwen",
+ "fake": false,
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "scenes": [
+  {
+   "dur": 10.96,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     10.96,
+     4
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     9.47,
+     "Lecture twenty. Artificial life and cellular automata. How simple local rules, applied everywhere at once, grow whole worlds."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/489bb74c8b1a0a2e.wav",
+     "at": 0.5,
+     "len": 8.72
+    }
+   ]
+  },
+  {
+   "dur": 31.672,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.52,
+     3.4
+    ],
+    [
+     16.62,
+     6.4
+    ],
+    [
+     22.48,
+     9.4
+    ],
+    [
+     31.672,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.27,
+     "Juniper wants a game world that builds itself: Moss Caves."
+    ],
+    [
+     6.52,
+     16.37,
+     "In the late 1940s, Ulam and von Neumann imagined a toy universe of cells."
+    ],
+    [
+     16.62,
+     22.23,
+     "Each cell follows simple local rules..."
+    ],
+    [
+     22.48,
+     29.77,
+     "...and complex global patterns emerge."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/c8df26b5edf6bbef.wav",
+     "at": 0.5,
+     "len": 5.52
+    },
+    {
+     "file": "videos/audio/clips/1dbddae613c8fc89.wav",
+     "at": 6.52,
+     "len": 9.6
+    },
+    {
+     "file": "videos/audio/clips/a7f45588693c41e9.wav",
+     "at": 16.62,
+     "len": 5.36
+    },
+    {
+     "file": "videos/audio/clips/1398bf8b4bac43c2.wav",
+     "at": 22.48,
+     "len": 7.04
+    }
+   ]
+  },
+  {
+   "dur": 26.772,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     4.28,
+     3.4
+    ],
+    [
+     10.46,
+     6.4
+    ],
+    [
+     18.8,
+     9.6
+    ],
+    [
+     26.772,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     4.03,
+     "A cellular automaton is a grid of cells."
+    ],
+    [
+     4.28,
+     10.21,
+     "Each cell has a few states, usually two: active or inactive."
+    ],
+    [
+     10.46,
+     18.55,
+     "von Neumann neighbourhood: four cells. Moore: all eight."
+    ],
+    [
+     18.8,
+     25.21,
+     "Lines, grids or cubes, and often the edges wrap around."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/a6ba61c8eeffc855.wav",
+     "at": 0.5,
+     "len": 3.28
+    },
+    {
+     "file": "videos/audio/clips/504e0b5f159cedf1.wav",
+     "at": 4.28,
+     "len": 5.68
+    },
+    {
+     "file": "videos/audio/clips/7779069c392ce55e.wav",
+     "at": 10.46,
+     "len": 7.84
+    },
+    {
+     "file": "videos/audio/clips/e21991cdde754697.wav",
+     "at": 18.8,
+     "len": 6.16
+    }
+   ]
+  },
+  {
+   "dur": 23.336,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     5.88,
+     3.4
+    ],
+    [
+     11.26,
+     6.4
+    ],
+    [
+     16.8,
+     9.4
+    ],
+    [
+     23.336,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     5.63,
+     "Time moves in ticks. Each tick, the rules update every cell."
+    ],
+    [
+     5.88,
+     11.01,
+     "A cell's next state depends on itself and its neighbours."
+    ],
+    [
+     11.26,
+     16.55,
+     "All cells change at once, from the same old configuration."
+    ],
+    [
+     16.8,
+     21.69,
+     "Each tick's grid is one system configuration."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/c7cbd877f670712e.wav",
+     "at": 0.5,
+     "len": 4.88
+    },
+    {
+     "file": "videos/audio/clips/04dd810dcac0a13a.wav",
+     "at": 5.88,
+     "len": 4.88
+    },
+    {
+     "file": "videos/audio/clips/96628f8f26e07399.wav",
+     "at": 11.26,
+     "len": 5.04
+    },
+    {
+     "file": "videos/audio/clips/92d5b8600c0a9117.wav",
+     "at": 16.8,
+     "len": 4.64
+    }
+   ]
+  },
+  {
+   "dur": 28.236,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.56,
+     3.6
+    ],
+    [
+     16.22,
+     6.8
+    ],
+    [
+     22,
+     10.4
+    ],
+    [
+     28.236,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.31,
+     "Wolfram's elementary CA: one row, two states, nearest neighbours."
+    ],
+    [
+     7.56,
+     15.97,
+     "Three cells make 8 patterns; each pattern says on or off next."
+    ],
+    [
+     16.22,
+     21.75,
+     "Rule 90, row after row, draws triangles inside triangles."
+    ],
+    [
+     22,
+     27.13,
+     "Eight on-or-off choices: 256 rules in all."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/cc243e1151cab8f9.wav",
+     "at": 0.5,
+     "len": 6.56
+    },
+    {
+     "file": "videos/audio/clips/9c5d946044ab53e5.wav",
+     "at": 7.56,
+     "len": 8.16
+    },
+    {
+     "file": "videos/audio/clips/88e2bacb94e6129d.wav",
+     "at": 16.22,
+     "len": 5.28
+    },
+    {
+     "file": "videos/audio/clips/724fd17b11503be3.wav",
+     "at": 22,
+     "len": 4.88
+    }
+   ]
+  },
+  {
+   "dur": 24.915,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     4.12,
+     3.6
+    ],
+    [
+     13.18,
+     6.8
+    ],
+    [
+     19.04,
+     10.4
+    ],
+    [
+     24.915,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     3.87,
+     "Conway's Game of Life uses just two rules."
+    ],
+    [
+     4.12,
+     12.93,
+     "Off with exactly 3 on neighbours: on. On with 2 or 3: stays on."
+    ],
+    [
+     13.18,
+     18.79,
+     "A glider rebuilds itself every 4 generations, one square along."
+    ],
+    [
+     19.04,
+     23.05,
+     "Nobody wrote walk into the rules: it emerges."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/9da3c9a814d338ad.wav",
+     "at": 0.5,
+     "len": 3.12
+    },
+    {
+     "file": "videos/audio/clips/fa495fb956d8c54e.wav",
+     "at": 4.12,
+     "len": 8.56
+    },
+    {
+     "file": "videos/audio/clips/b1dbcc8abea08d8d.wav",
+     "at": 13.18,
+     "len": 5.36
+    },
+    {
+     "file": "videos/audio/clips/1a874e3864bf5463.wav",
+     "at": 19.04,
+     "len": 3.76
+    }
+   ]
+  },
+  {
+   "dur": 28.421,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.8,
+     3.6
+    ],
+    [
+     12.7,
+     6.8
+    ],
+    [
+     21.04,
+     10.2
+    ],
+    [
+     28.421,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.55,
+     "Every CA is local, parallel and the same everywhere."
+    ],
+    [
+     7.8,
+     12.45,
+     "But you can't predict what a CA will do just from its rules."
+    ],
+    [
+     12.7,
+     20.79,
+     "Wolfram's classes: it settles flat, or into simple repeating shapes..."
+    ],
+    [
+     21.04,
+     26.73,
+     "...or chaos, or complex structures that last."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/1d0d2739bf4898a1.wav",
+     "at": 0.5,
+     "len": 6.8
+    },
+    {
+     "file": "videos/audio/clips/f90a00a144ee2ebe.wav",
+     "at": 7.8,
+     "len": 4.4
+    },
+    {
+     "file": "videos/audio/clips/7d83a7cd001cf123.wav",
+     "at": 12.7,
+     "len": 7.84
+    },
+    {
+     "file": "videos/audio/clips/91a09083a19bac06.wav",
+     "at": 21.04,
+     "len": 5.44
+    }
+   ]
+  },
+  {
+   "dur": 23.429,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     3.8,
+     3.6
+    ],
+    [
+     12.78,
+     7.2
+    ],
+    [
+     17.2,
+     10.4
+    ],
+    [
+     23.429,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     3.55,
+     "Juniper's caves start as random rock."
+    ],
+    [
+     3.8,
+     12.53,
+     "The rule: rock if T is at least 5 in the 3 by 3 block, otherwise floor."
+    ],
+    [
+     12.78,
+     16.95,
+     "A few passes, and specks vanish while caves open up."
+    ],
+    [
+     17.2,
+     22.73,
+     "The same idea models forest fires and epidemics like Covid-19."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/fba3ed93bc2ea6d8.wav",
+     "at": 0.5,
+     "len": 2.8
+    },
+    {
+     "file": "videos/audio/clips/a2d49d1278446e2d.wav",
+     "at": 3.8,
+     "len": 8.48
+    },
+    {
+     "file": "videos/audio/clips/7946108bfb51c74e.wav",
+     "at": 12.78,
+     "len": 3.92
+    },
+    {
+     "file": "videos/audio/clips/611f7d3497dbf7f5.wav",
+     "at": 17.2,
+     "len": 5.28
+    }
+   ]
+  },
+  {
+   "dur": 13.328,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     4.76,
+     2
+    ],
+    [
+     9.02,
+     3.1
+    ],
+    [
+     13.328,
+     9
+    ]
+   ],
+   "caps": [],
+   "clips": [
+    {
+     "file": "videos/audio/clips/f6dc667132f3679d.wav",
+     "at": 0.5,
+     "len": 3.76
+    },
+    {
+     "file": "videos/audio/clips/e4bff980aed20c8f.wav",
+     "at": 4.76,
+     "len": 3.76
+    },
+    {
+     "file": "videos/audio/clips/5fb99a458fc733f1.wav",
+     "at": 9.02,
+     "len": 3.52
+    }
+   ]
+  }
+ ]
+}
