@@ -9,7 +9,7 @@ import { root } from "./video-lib.js";
 
 const COURSES = [
   ["lecture", "nic", 20],
-  ["ds", "ds", 16],
+  ["ds", "ds", 17],
   ["algo", "algo", 10],
 ];
 const write = process.argv.includes("--write");

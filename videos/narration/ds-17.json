@@ -1,0 +1,219 @@
+{
+ "engine": "qwen",
+ "voices": {
+  "qwen": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "language": "English",
+   "ref": "videos/voice-ref/narrator.wav",
+   "ref_text": "On the battlefield, four players with monster-like strength appeared. Each of the players had already destroyed their colonies. These players were so equally strong, they created a four-way deadlock."
+  }
+ },
+ "pace": {
+  "pause": 0.5,
+  "lead": 0.5,
+  "tail": 0.8,
+  "speed": 1,
+  "warp": true,
+  "minStretch": 0.55
+ },
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "look": {
+  "bar": false
+ },
+ "scenes": [
+  {
+   "at": [
+    0.9
+   ],
+   "lines": [
+    "Lecture seventeen. Scaling generative AI: making it bigger and faster, and what that costs the planet."
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Meet Parrot, a chat assistant that answers students' questions.",
+     "Parrot answers students' questions."
+    ],
+    [
+     "It started small. Now a million students want it, at exam time, all at once.",
+     "Now a million students want it, all at once."
+    ],
+    [
+     "Scale means three things. Capability: more useful tasks, done reliably. Training: how much data and computation build the model. Serving: how many requests it can answer, quickly and cheaply.",
+     "Scale means three things: capability, training and serving."
+    ],
+    [
+     "Scaling is a system problem. Speed up one part, then ask which limit appears next.",
+     "Speed up one part, then ask what limits you next."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "A student's prompt goes to the service, which prepares it, queues it and routes it to the hardware.",
+     "A prompt goes to the service, which queues and routes it."
+    ],
+    [
+     "The model generates the answer, and it travels back to the student.",
+     "The model generates the answer, and it travels back."
+    ],
+    [
+     "So the wait adds up three things: network time, queueing, and generation.",
+     "The wait adds up: network, queueing and generation."
+    ],
+    [
+     "At peak time, requests pile up in the queue, even if the model itself is fast.",
+     "At peak time, requests pile up in the queue."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Training adjusts the model's weights using many examples, and saves the result.",
+     "Training adjusts the weights on many examples."
+    ],
+    [
+     "Inference uses that saved model to answer each new prompt.",
+     "Inference uses the saved model to answer each new prompt."
+    ],
+    [
+     "Training is huge but occasional. Inference repeats every single time the service is used.",
+     "Training is rare and huge; inference repeats on every use."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "How much work is training? Count the operations. One multiply-add is two FLOPs.",
+     "Count the work: one multiply-add is two FLOPs."
+    ],
+    [
+     "The forward pass is about two N D. The backward pass does two more of that size: the weight gradients, and the gradient for the previous layer.",
+     "Forward 2ND, then two backward passes of 2ND each."
+    ],
+    [
+     "Together, the training work C is about six N D.",
+     "Together, the training work C is about 6ND."
+    ],
+    [
+     "Seventy billion parameters and one point four trillion tokens: about five point eight eight times ten to the twenty three FLOPs.",
+     "70 billion parameters, 1.4 trillion tokens: 5.88 × 10²³ FLOPs."
+    ],
+    [
+     "The sustained speed sets the time. At one exaflop per second, that is about six point eight days.",
+     "At a sustained 1 EFLOP per second, about 6.8 days."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "More data is not free. It needs storage, cleaning, removing duplicates, and checking you are allowed to use it.",
+     "More data means storage, cleaning and permission checks."
+    ],
+    [
+     "Curation drops repeats and errors. Better data can be worth more than more data.",
+     "Curation drops repeats and errors: better can beat bigger."
+    ],
+    [
+     "Bigger models need more memory and more computation to run.",
+     "Bigger models need more memory and computation."
+    ],
+    [
+     "If a model is too costly or too slow for its task, it is the wrong choice.",
+     "Too costly or slow for the task? Then it is the wrong choice."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "A service runs at the pace of its slowest stage. Here, the accelerators: sixty answers a second.",
+     "The slowest stage sets the pace: 60 answers a second."
+    ],
+    [
+     "Double the accelerators. Now memory is the limit, at one hundred.",
+     "Double the accelerators: now memory limits us, at 100."
+    ],
+    [
+     "Double the memory. The accelerators are the limit again, at one hundred and twenty.",
+     "Double the memory: the accelerators again, at 120."
+    ],
+    [
+     "Double them once more. Now the data feed holds us back, at one hundred and fifty.",
+     "Double them: now the data feed, at 150."
+    ],
+    [
+     "Double the feed, and we reach two hundred a second. Every fix exposed the next bottleneck.",
+     "Double the feed: 200 a second. The bottleneck kept moving."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "Two million answers at half a watt hour each is one thousand kilowatt hours a day.",
+     "2,000,000 answers at 0.5 Wh each: 1,000 kWh a day."
+    ],
+    [
+     "Now feed that same electricity from three different grids.",
+     "The same electricity, from three different grids."
+    ],
+    [
+     "Fifty, two hundred and fifty, or seven hundred kilograms of carbon dioxide. Energy is not carbon.",
+     "50, 250 or 700 kg of CO₂: energy is not carbon."
+    ],
+    [
+     "So a fair comparison states what it counted, which grid it assumed, and over what time.",
+     "A fair comparison states its boundary, grid and time period."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "The impact of a service is the impact per use, times the number of uses.",
+     "Impact per use, times the number of uses."
+    ],
+    [
+     "Make each answer twice as efficient, and the day drops to five hundred kilowatt hours.",
+     "Twice as efficient: 500 kWh a day."
+    ],
+    [
+     "But cheaper answers get used more. Triple the use, and it rises to one thousand five hundred.",
+     "Cheaper answers, so use triples: 1,500 kWh."
+    ],
+    [
+     "Then add training, idle capacity, and making the hardware itself.",
+     "Also count training, idle capacity and the hardware's life."
+    ],
+    [
+     "So build the smallest system that meets the need, and measure it over its whole life.",
+     "Build the smallest system that meets the need."
+    ]
+   ]
+  },
+  {
+   "at": [
+    0.9,
+    2.0,
+    3.1
+   ],
+   "lines": [
+    "Training work is about six N D, and inference repeats on every use.",
+    "The slowest stage sets the pace. Fix it, then find the next one.",
+    "Energy is not carbon. Measure the whole system, and keep it small."
+   ]
+  }
+ ]
+}

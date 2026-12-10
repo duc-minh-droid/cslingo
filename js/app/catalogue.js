@@ -58,6 +58,7 @@
         14: "Lecture 14 — Tensors",
         15: "Lecture 15 — High-performance computing",
         16: "Lecture 16 — Hardware–software co-design",
+        17: "Lecture 17 — Scalability and sustainability of generative AI",
       },
     },
     algo: {
