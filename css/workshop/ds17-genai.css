@@ -1,0 +1,17 @@
+/* Data Science Lecture 17 (scalability and sustainability of generative AI): labels in front of the demos' button rows,
+   the bottleneck buttons and the 17.W workshop card. Classes prefixed ds17-. */
+.ds17-lbl {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 4px;
+}
+.ds17-ups {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ds17-ws .controls {
+  margin-bottom: 6px;
+}

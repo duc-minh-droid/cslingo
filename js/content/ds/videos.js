@@ -264,6 +264,21 @@
         "Measure and iterate",
       ],
     },
+    {
+      n: 17,
+      blurb:
+        "Lecture 17 in pictures: kinds of scale, training work C ≈ 6ND, moving bottlenecks, and why energy is not carbon.",
+      chapters: [
+        "Three kinds of scale",
+        "From prompt to answer",
+        "Training and inference",
+        "Counting the training work",
+        "Better data, the right size",
+        "The bottleneck moves",
+        "Energy is not carbon",
+        "Measure the whole system",
+      ],
+    },
   ];
 
   // videos that have the voice-over, with their length in whole minutes; the others are still the silent versions
@@ -284,6 +299,7 @@
     14: 4,
     15: 5,
     16: 4,
+    17: 4,
   };
 
   VIDEOS.forEach(({ n, blurb, chapters }) => {

@@ -1,0 +1,699 @@
+{
+ "engine": "qwen",
+ "fake": false,
+ "music": {
+  "file": "videos/music/theme.mp3",
+  "beats": "videos/music/theme.beats.json",
+  "snap": "downbeats",
+  "start": 0,
+  "volume": 0.22
+ },
+ "scenes": [
+  {
+   "dur": 9.288,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     9.288,
+     4
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.39,
+     "Lecture seventeen. Scaling generative AI: making it bigger and faster, and what that costs the planet."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/034e283cfb559a8b.wav",
+     "at": 0.5,
+     "len": 6.64
+    }
+   ]
+  },
+  {
+   "dur": 33.344,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     4.92,
+     3
+    ],
+    [
+     11.34,
+     5.6
+    ],
+    [
+     25.68,
+     9.8
+    ],
+    [
+     33.344,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     4.67,
+     "Parrot answers students' questions."
+    ],
+    [
+     4.92,
+     11.09,
+     "Now a million students want it, all at once."
+    ],
+    [
+     11.34,
+     25.43,
+     "Scale means three things: capability, training and serving."
+    ],
+    [
+     25.68,
+     31.77,
+     "Speed up one part, then ask what limits you next."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/25c8497636cabdcf.wav",
+     "at": 0.5,
+     "len": 3.92
+    },
+    {
+     "file": "videos/audio/clips/3e7e54cc32a61c29.wav",
+     "at": 4.92,
+     "len": 5.92
+    },
+    {
+     "file": "videos/audio/clips/15cc48cfa086e12e.wav",
+     "at": 11.34,
+     "len": 13.84
+    },
+    {
+     "file": "videos/audio/clips/e189cf5a15d00971.wav",
+     "at": 25.68,
+     "len": 5.84
+    }
+   ]
+  },
+  {
+   "dur": 25.101,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7,
+     3.6
+    ],
+    [
+     11.5,
+     6.6
+    ],
+    [
+     17.44,
+     9.8
+    ],
+    [
+     25.101,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.75,
+     "A prompt goes to the service, which queues and routes it."
+    ],
+    [
+     7,
+     11.25,
+     "The model generates the answer, and it travels back."
+    ],
+    [
+     11.5,
+     17.19,
+     "The wait adds up: network, queueing and generation."
+    ],
+    [
+     17.44,
+     23.53,
+     "At peak time, requests pile up in the queue."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/32721b534fdb8d3b.wav",
+     "at": 0.5,
+     "len": 6
+    },
+    {
+     "file": "videos/audio/clips/a73fb8452709cdb1.wav",
+     "at": 7,
+     "len": 4
+    },
+    {
+     "file": "videos/audio/clips/b86fb8eabd8f4a88.wav",
+     "at": 11.5,
+     "len": 5.44
+    },
+    {
+     "file": "videos/audio/clips/9955aa380f3618cd.wav",
+     "at": 17.44,
+     "len": 5.84
+    }
+   ]
+  },
+  {
+   "dur": 18.227,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.68,
+     3.8
+    ],
+    [
+     11.1,
+     7.2
+    ],
+    [
+     18.227,
+     12
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.43,
+     "Training adjusts the weights on many examples."
+    ],
+    [
+     6.68,
+     10.85,
+     "Inference uses the saved model to answer each new prompt."
+    ],
+    [
+     11.1,
+     17.59,
+     "Training is rare and huge; inference repeats on every use."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/ce915b8589ee00c8.wav",
+     "at": 0.5,
+     "len": 5.68
+    },
+    {
+     "file": "videos/audio/clips/cec77ec033cae437.wav",
+     "at": 6.68,
+     "len": 3.92
+    },
+    {
+     "file": "videos/audio/clips/4156015737750641.wav",
+     "at": 11.1,
+     "len": 6.24
+    }
+   ]
+  },
+  {
+   "dur": 38.336,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.64,
+     3
+    ],
+    [
+     17.02,
+     6.8
+    ],
+    [
+     21.04,
+     9
+    ],
+    [
+     29.62,
+     12.2
+    ],
+    [
+     38.336,
+     15
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.39,
+     "Count the work: one multiply-add is two FLOPs."
+    ],
+    [
+     7.64,
+     16.77,
+     "Forward 2ND, then two backward passes of 2ND each."
+    ],
+    [
+     17.02,
+     20.79,
+     "Together, the training work C is about 6ND."
+    ],
+    [
+     21.04,
+     29.37,
+     "70 billion parameters, 1.4 trillion tokens: 5.88 × 10²³ FLOPs."
+    ],
+    [
+     29.62,
+     36.51,
+     "At a sustained 1 EFLOP per second, about 6.8 days."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/f6d254437bf05ead.wav",
+     "at": 0.5,
+     "len": 6.64
+    },
+    {
+     "file": "videos/audio/clips/973846d0c93d7e46.wav",
+     "at": 7.64,
+     "len": 8.88
+    },
+    {
+     "file": "videos/audio/clips/4eb6f92826c1c366.wav",
+     "at": 17.02,
+     "len": 3.52
+    },
+    {
+     "file": "videos/audio/clips/a4eba628127cb288.wav",
+     "at": 21.04,
+     "len": 8.08
+    },
+    {
+     "file": "videos/audio/clips/decb1397bdd89f86.wav",
+     "at": 29.62,
+     "len": 6.64
+    }
+   ]
+  },
+  {
+   "dur": 26.657,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     8.2,
+     3.6
+    ],
+    [
+     14.38,
+     7
+    ],
+    [
+     18.88,
+     10
+    ],
+    [
+     26.657,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.95,
+     "More data means storage, cleaning and permission checks."
+    ],
+    [
+     8.2,
+     14.13,
+     "Curation drops repeats and errors: better can beat bigger."
+    ],
+    [
+     14.38,
+     18.63,
+     "Bigger models need more memory and computation."
+    ],
+    [
+     18.88,
+     24.49,
+     "Too costly or slow for the task? Then it is the wrong choice."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/7986bfc1c41d2cdd.wav",
+     "at": 0.5,
+     "len": 7.2
+    },
+    {
+     "file": "videos/audio/clips/93d6cf3788e0a945.wav",
+     "at": 8.2,
+     "len": 5.68
+    },
+    {
+     "file": "videos/audio/clips/b4865caf63ee7269.wav",
+     "at": 14.38,
+     "len": 4
+    },
+    {
+     "file": "videos/audio/clips/fc0cd5aec2955385.wav",
+     "at": 18.88,
+     "len": 5.36
+    }
+   ]
+  },
+  {
+   "dur": 31.695,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     7.64,
+     3
+    ],
+    [
+     12.62,
+     6
+    ],
+    [
+     18.16,
+     9
+    ],
+    [
+     24.34,
+     12
+    ],
+    [
+     31.695,
+     16
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     7.39,
+     "The slowest stage sets the pace: 60 answers a second."
+    ],
+    [
+     7.64,
+     12.37,
+     "Double the accelerators: now memory limits us, at 100."
+    ],
+    [
+     12.62,
+     17.91,
+     "Double the memory: the accelerators again, at 120."
+    ],
+    [
+     18.16,
+     24.09,
+     "Double them: now the data feed, at 150."
+    ],
+    [
+     24.34,
+     30.67,
+     "Double the feed: 200 a second. The bottleneck kept moving."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/17df4adf3063abe7.wav",
+     "at": 0.5,
+     "len": 6.64
+    },
+    {
+     "file": "videos/audio/clips/b4c1eb897c266354.wav",
+     "at": 7.64,
+     "len": 4.48
+    },
+    {
+     "file": "videos/audio/clips/efd091cc79e2e17f.wav",
+     "at": 12.62,
+     "len": 5.04
+    },
+    {
+     "file": "videos/audio/clips/9de56abcf905b8e8.wav",
+     "at": 18.16,
+     "len": 5.68
+    },
+    {
+     "file": "videos/audio/clips/75d38e22c1b47527.wav",
+     "at": 24.34,
+     "len": 6.08
+    }
+   ]
+  },
+  {
+   "dur": 25.101,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.36,
+     3.6
+    ],
+    [
+     10.54,
+     7.2
+    ],
+    [
+     18.16,
+     10.2
+    ],
+    [
+     25.101,
+     13
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.11,
+     "2,000,000 answers at 0.5 Wh each: 1,000 kWh a day."
+    ],
+    [
+     6.36,
+     10.29,
+     "The same electricity, from three different grids."
+    ],
+    [
+     10.54,
+     17.91,
+     "50, 250 or 700 kg of CO₂: energy is not carbon."
+    ],
+    [
+     18.16,
+     24.25,
+     "A fair comparison states its boundary, grid and time period."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/0d91e7a36799945d.wav",
+     "at": 0.5,
+     "len": 5.36
+    },
+    {
+     "file": "videos/audio/clips/21fcd9e23b9a91a2.wav",
+     "at": 6.36,
+     "len": 3.68
+    },
+    {
+     "file": "videos/audio/clips/0070d6b7d7b84d4d.wav",
+     "at": 10.54,
+     "len": 7.12
+    },
+    {
+     "file": "videos/audio/clips/0de11c0c71146103.wav",
+     "at": 18.16,
+     "len": 5.84
+    }
+   ]
+  },
+  {
+   "dur": 31.974,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.4
+    ],
+    [
+     6.36,
+     3.4
+    ],
+    [
+     12.46,
+     6.4
+    ],
+    [
+     19.52,
+     9.4
+    ],
+    [
+     24.66,
+     11.8
+    ],
+    [
+     31.974,
+     14
+    ]
+   ],
+   "caps": [
+    [
+     0.5,
+     6.11,
+     "Impact per use, times the number of uses."
+    ],
+    [
+     6.36,
+     12.21,
+     "Twice as efficient: 500 kWh a day."
+    ],
+    [
+     12.46,
+     19.27,
+     "Cheaper answers, so use triples: 1,500 kWh."
+    ],
+    [
+     19.52,
+     24.41,
+     "Also count training, idle capacity and the hardware's life."
+    ],
+    [
+     24.66,
+     30.27,
+     "Build the smallest system that meets the need."
+    ]
+   ],
+   "clips": [
+    {
+     "file": "videos/audio/clips/2b0ba916f3442f15.wav",
+     "at": 0.5,
+     "len": 5.36
+    },
+    {
+     "file": "videos/audio/clips/dd353ea44fc0d92a.wav",
+     "at": 6.36,
+     "len": 5.6
+    },
+    {
+     "file": "videos/audio/clips/36a4f9167f27cf22.wav",
+     "at": 12.46,
+     "len": 6.56
+    },
+    {
+     "file": "videos/audio/clips/46253504deba5f3c.wav",
+     "at": 19.52,
+     "len": 4.64
+    },
+    {
+     "file": "videos/audio/clips/6928ee6477e34397.wav",
+     "at": 24.66,
+     "len": 5.36
+    }
+   ]
+  },
+  {
+   "dur": 18.32,
+   "warp": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     6.12,
+     2
+    ],
+    [
+     11.66,
+     3.1
+    ],
+    [
+     18.32,
+     9
+    ]
+   ],
+   "caps": [],
+   "clips": [
+    {
+     "file": "videos/audio/clips/a6b05c650adf54b4.wav",
+     "at": 0.5,
+     "len": 5.12
+    },
+    {
+     "file": "videos/audio/clips/4f271e13124011be.wav",
+     "at": 6.12,
+     "len": 5.04
+    },
+    {
+     "file": "videos/audio/clips/ef4649b798283135.wav",
+     "at": 11.66,
+     "len": 4.56
+    }
+   ]
+  }
+ ]
+}

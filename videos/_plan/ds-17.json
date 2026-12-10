@@ -1,0 +1,51 @@
+{
+ "slug": "ds-17",
+ "dir": "d17",
+ "title": "Scalability and sustainability of generative AI",
+ "outline": "Lecture 17 video (Data Science, COM3021): 'Scalability and sustainability of generative AI' (title card 'Scaling GenAI'). 10 scenes, 123 s. Running example Parrot (lessons ds-l17-*.js). COLOURS: blue service and inference; purple training and the model; orange electricity, demand, the total work C; green good outcomes; red problems (bottleneck, queue, coal grid); grey frames. Numbers from videos/d17/common.js (D17.FLOPS, D17.PIPE, D17.GRID, D17.REB), asserted at load.",
+ "titleCard": {
+  "kicker": "Data Science · Lecture 17",
+  "title": "Scaling GenAI",
+  "sub": "Bigger, faster, and what it costs the planet",
+  "who": "pebble",
+  "dur": 4
+ },
+ "scenes": [
+  {
+   "n": 2,
+   "file": "scene-02-scale.js"
+  },
+  {
+   "n": 3,
+   "file": "scene-03-path.js"
+  },
+  {
+   "n": 4,
+   "file": "scene-04-train.js"
+  },
+  {
+   "n": 5,
+   "file": "scene-05-flops.js"
+  },
+  {
+   "n": 6,
+   "file": "scene-06-data.js"
+  },
+  {
+   "n": 7,
+   "file": "scene-07-bottleneck.js"
+  },
+  {
+   "n": 8,
+   "file": "scene-08-carbon.js"
+  },
+  {
+   "n": 9,
+   "file": "scene-09-whole.js"
+  },
+  {
+   "n": 10,
+   "file": "scene-10-recap.js"
+  }
+ ]
+}
